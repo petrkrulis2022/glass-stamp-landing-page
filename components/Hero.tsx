@@ -35,9 +35,11 @@ export default function Hero() {
         {/* Text Content */}
         <div className="text-left space-y-8">
           <h1 className="text-4xl md:text-6xl font-bold font-heading text-white leading-tight">
-            Protecting the{" "}
-            <span className="text-glass-silver">European Union</span> from AI
-            video fake adversaries
+            All videos will soon be presumed fake,
+            <span className="text-glass-silver">
+              {" "}
+              unless they bear the stamp proving authenticity.
+            </span>
           </h1>
 
           <motion.div
@@ -84,7 +86,7 @@ export default function Hero() {
         />
 
         {/* Visual / Floating Stamp */}
-        <div className="relative flex items-center justify-center min-h-[400px] hidden md:flex">
+        <div className="relative min-h-[400px] hidden md:flex md:items-center md:justify-center">
           <div className="absolute inset-0 z-0 opacity-30 pointer-events-none">
             <Image
               src="/media/hero-visual.png"
